@@ -1,6 +1,6 @@
 # Ontwerpen
 
-### SCHETSEN🖍️
+### SCHETSEN✏️
 
 <img width="450" alt="Screenshot 2023-05-25 at 00 06 39" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/6e0d496f-497c-4b2c-ac5b-5b1e9d08feb7">
 
