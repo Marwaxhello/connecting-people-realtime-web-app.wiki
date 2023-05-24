@@ -1,5 +1,14 @@
 # Ontwerpen
 
+### SCHETSEN🖍️
+
+<img width="300" alt="Screenshot 2023-05-25 at 00 06 39" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/6e0d496f-497c-4b2c-ac5b-5b1e9d08feb7">
+
+<img width="300" alt="Screenshot 2023-05-25 at 00 06 58" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/b57a3853-e5b6-4b22-b73b-de09a1d3ea6a">
+
+
+
+
 ### FIGMA🥜
 
 We hebben besloten om verder te werken aan ons oude project en proberen het beter te maken. Ik heb hier een Figma gemaakt om een overzicht te krijgen van wat we van plan zijn te gaan bouwen. Ik heb een paar Nieuwe dingen toegevoegd namelijk de "Profile page", "Chat-room" en "Connect page" (Tinder geïnspireerd).
