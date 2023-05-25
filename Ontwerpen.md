@@ -17,3 +17,4 @@ We hebben besloten om verder te werken aan ons oude project en proberen het bete
 
 <img width="996" alt="Screenshot 2023-05-24 at 23 49 12" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/d91cbcc5-e5c9-4799-bd65-318965aaacf9">
 
+Bekijk onze Vini Mini [Figma](https://www.figma.com/file/22ZZWC1bxrtPs7MWshIlLJ/Vini-Mini?type=design&node-id=0-1&t=7gugiDj8Y2GzFyd0-0)
