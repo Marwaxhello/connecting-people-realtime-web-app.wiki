@@ -1,5 +1,5 @@
-- [Analyseren](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Analyseren-%F0%9F%91%80)
-- [Ontwerpen](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Ontwerpen--%E2%9C%8F%EF%B8%8F)
-- [Bouwen](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F)
-- [Integreren](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Integreren-%F0%9F%96%8A%EF%B8%8F)
-- [Testen](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Testen-%F0%9F%A7%AA)
+- [Analyseren](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Analyseren-%F0%9F%91%80) 👀 e
+- [Ontwerpen](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Ontwerpen--%E2%9C%8F%EF%B8%8F) ✏️ 
+- [Bouwen](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Bouwen-%F0%9F%8F%97%EF%B8%8F) 🏗️ 
+- [Integreren](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Integreren-%F0%9F%96%8A%EF%B8%8F) 🖊️ 
+- [Testen](https://github.com/Marwaxhello/connecting-people-realtime-web-app/wiki/Testen-%F0%9F%A7%AA) 🧪 
