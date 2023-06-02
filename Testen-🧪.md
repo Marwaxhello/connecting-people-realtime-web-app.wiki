@@ -1,1 +1,1 @@
-wonve
+We hebben alles wat we hebben gemaakt in de vorige sprint, en de chatroom en profielpagina van deze sprint gepresenteerd aan de opdrachtgever omdat ze de vorige keer helaas niet konden. Ze waren erg tevreden, ze vonden dat we hard hadden gewerkt. We hebben de feedback genoteerd: 
