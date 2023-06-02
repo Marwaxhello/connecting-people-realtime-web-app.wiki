@@ -1,1 +1,1 @@
-kovwjnw
+Tijdens deze fase hebben we gekeken naar wat Sockets.io ondersteund zodat we de website goed live kunnen zetten zonder bugs en heftige vertraging. Hier hebben we [adaptable](https://adaptable.io/) voor gebruikt.
