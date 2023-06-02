@@ -1,3 +1,15 @@
 # Bouwen
 
-We hebben besloten om verder te gaan werken aan ons oude project. Als eerst had Maaike alles gecloned naar de nieuwe repository
+We hebben besloten om verder te gaan werken aan ons oude project. Als eerst had Maaike alles gecloned naar de nieuwe repository. We hebben twee nieuwe paginas aangemaakt namelijkt de profiel pagina en de chat pagina.
+
+### PROFIEL👤
+
+Hier heb ik mijn pagina aangemaakt en in de partials map gezet. Daarna ben ik begonnen met de html (alle informatie en foto's in de html zetten).
+
+<img width="800" alt="Screenshot 2023-06-02 at 19 55 00" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/0a280dc6-9aa9-4c4b-8cbc-af694935fec9">
+
+We hebben bij elke stap in onze css een logische naam (in de comments) gegeven, zodat wij alles makkelijk kunnen vinden.
+
+<img width="800" alt="Screenshot 2023-06-02 at 19 58 03" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/2b66ca94-7243-4c54-8f62-7a495eab1fbf">
+
+Bij het Bouwen van beide pagina’s kwamen tegen een probleem aan. 
