@@ -12,4 +12,17 @@ We hebben bij elke stap in onze css een logische naam (in de comments) gegeven, 
 
 <img width="800" alt="Screenshot 2023-06-02 at 19 58 03" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/2b66ca94-7243-4c54-8f62-7a495eab1fbf">
 
-Bij het Bouwen van beide pagina’s kwamen tegen een probleem aan. 
+Bij het Bouwen van beide pagina’s kwamen tegen een probleem aan. De lijntjes en de informatie op de goeie plek te krijgen!
+Dit hebben wij doormiddel van grids opgelost.
+
+<img width="800" alt="Screenshot 2023-06-02 at 20 02 45" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/80a33608-591e-4568-aba6-4874e9948962">
+
+<img width="800" alt="Screenshot 2023-06-02 at 20 05 13" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/edbab2a7-92f9-4c8a-9d0f-7f27e953b575">
+
+### CHAT💬
+
+Als eerst hebben we alle foto's verzameld en alle informatie wat op dit pagina moet komen in de html gezet. 
+
+<img width="800" alt="Screenshot 2023-06-02 at 20 06 58" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/50f7ac2f-94de-41dd-a12d-7d526fac5a0f">
+
+
