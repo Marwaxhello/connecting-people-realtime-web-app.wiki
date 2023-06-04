@@ -26,3 +26,12 @@ Als eerst hebben we alle foto's verzameld en alle informatie wat op dit pagina m
 <img width="800" alt="Screenshot 2023-06-02 at 20 06 58" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/50f7ac2f-94de-41dd-a12d-7d526fac5a0f">
 
 
+<img width="800" alt="Screenshot 2023-06-04 at 14 26 58" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/0c7e502c-4330-443d-b839-314bb9d14fde">
+
+States
+
+<img width="1041" alt="Screenshot 2023-06-04 at 14 28 35" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/2c38c88e-47e3-4811-9254-f807e9ceb04f">
+
+
+#### JAVASCRIPT
+<img width="711" alt="Screenshot 2023-06-04 at 14 29 38" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/66e6ab69-6450-48a7-94dc-7a1f4222c262">
