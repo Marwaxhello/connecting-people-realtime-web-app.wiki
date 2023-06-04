@@ -20,8 +20,12 @@ We hebben besloten om verder te werken aan ons oude project en proberen het bete
 Bekijk onze Vini Mini [Figma](https://www.figma.com/file/22ZZWC1bxrtPs7MWshIlLJ/Vini-Mini?type=design&node-id=0-1&t=7gugiDj8Y2GzFyd0-0)
 
 # UI States
-Schets:
+Maaike Schets:
 <br>![WhatsApp Image 2023-05-31 at 12 05 27](https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861144/8c1e2fa7-086f-4b48-a4c5-336cb4c0c83f)
+
+Marwa Schets: 
+
+<img width="500" alt="Screenshot 2023-06-04 at 14 04 19" src="https://github.com/Marwaxhello/connecting-people-ui-stack/assets/112861555/0a9b9493-8ef8-41c1-a58e-fc093d06d6d7">
 
 ## Empty state
 Schets:
