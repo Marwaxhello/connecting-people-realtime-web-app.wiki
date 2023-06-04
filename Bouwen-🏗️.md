@@ -34,4 +34,6 @@ States
 
 
 #### JAVASCRIPT
+We hebben de socket.io toegevoegd aan onze project met belup van npm install.
+
 <img width="711" alt="Screenshot 2023-06-04 at 14 29 38" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861555/66e6ab69-6450-48a7-94dc-7a1f4222c262">
