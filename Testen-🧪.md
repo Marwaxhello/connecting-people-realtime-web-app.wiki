@@ -4,6 +4,8 @@
 
 We hebben alles wat we hebben gemaakt in de vorige sprint, en de chatroom en profielpagina van deze sprint gepresenteerd aan de opdrachtgever omdat ze de vorige keer helaas niet konden. Ze waren erg tevreden, ze vonden dat we hard hadden gewerkt. We hebben de feedback genoteerd: 
 
+## Feedback
+
 ![WhatsApp Image 2023-06-02 at 10 36 32](https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861144/a3601414-bd71-4184-826c-95162073f8d8)
 
 Verder heb ik onze real-time chat op mijn mobiel en laptop getest!
